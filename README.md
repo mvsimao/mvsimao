@@ -85,6 +85,8 @@ I specialize in bridging **rigorous software engineering practices with data pla
 ### :fire: GitHub Stats
 
 <div align="center">
-  <img height="140em" src="https://github-readme-stats.vercel.app/api?username=mvsimao&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-  <img height="140em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mvsimao&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+  <a href="https://github.com/mvsimao" id="stats">
+    <img height="150em" src="https://github-stats-extended.vercel.app/api?username=mvsimao&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
+    <img height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mvsimao&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+  </a>
 </div>
