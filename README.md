@@ -76,6 +76,7 @@ I specialize in bridging **rigorous software engineering practices with data pla
 ### :package: Featured Projects
 
 - 🤖 **[Autonomous Data Platform Modernization Suite](https://github.com/mvsimao/agent-skills):** Enterprise automation framework for large-scale Databricks (Spark/Delta) to GCP (BigQuery + Dataform + Airflow) migrations via deterministic tooling and surgical LLM code generation.
+- 🎵 **[M5Stack Core Spotify Desk Companion & Pioneer DJ Visualizer](https://github.com/mvsimao/m5stack-spotify-companion):** Zero-latency hardware audio visualizer and media controller featuring Windows WASAPI digital loopback, high-resolution 2048 FFT analysis across 16 bands, and Pioneer DJ-style segmented LED meters on ESP32.
 - 🌊 **[Real-Time Omnichannel Messaging Lakehouse](https://github.com/mvsimao/realtime-messaging-lakehouse):** End-to-end streaming data platform implementing Medallion architecture using Terraform, Redpanda/Kafka, PySpark, Delta Lake, and BigQuery.
 - 🌪️ **[Modern Data Stack Orchestrator](https://github.com/mvsimao/modern-stack):** Centralized workflow orchestration and data quality validation hub built with Apache Airflow, Astronomer Astro CLI, Docker, and Pytest.
 - 📈 **[Commodities Data Warehouse & Analytics](https://github.com/mvsimao/open-dw-workshop):** Full-cycle ELT financial market analytics platform featuring automated ingestion, dbt dimensional modeling on PostgreSQL, and Streamlit visualization.
