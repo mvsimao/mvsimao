@@ -77,8 +77,8 @@ I specialize in bridging **rigorous software engineering practices with data pla
 
 - 🤖 **[Autonomous Data Platform Modernization Suite](https://github.com/mvsimao/agent-skills):** Enterprise automation framework for large-scale Databricks (Spark/Delta) to GCP (BigQuery + Dataform + Airflow) migrations via deterministic tooling and surgical LLM code generation.
 - 🌊 **[Real-Time Omnichannel Messaging Lakehouse](https://github.com/mvsimao/realtime-messaging-lakehouse):** End-to-end streaming data platform implementing Medallion architecture using Terraform, Redpanda/Kafka, PySpark, Delta Lake, and BigQuery.
-- 🌪️ **[Modern Data Stack Orchestrator](https://github.com/mvsimao/modern-stack):** Centralized workflow orchestration and data quality validation hub built with Apache Airflow, Astronomer Astro CLI, Docker, and Pytest.
-- 📈 **[Commodities Data Warehouse & Analytics](https://github.com/mvsimao/open-dw-workshop):** Full-cycle ELT financial market analytics platform featuring automated ingestion, dbt dimensional modeling on PostgreSQL, and Streamlit visualization.
+- 🌪️ **[Modern Data Stack Orchestrator](https://github.com/mvsimao/airflow-data-orchestrator):** Centralized workflow orchestration and data quality validation hub built with Apache Airflow, Astronomer Astro CLI, Docker, and Pytest.
+- 📈 **[Commodities Data Warehouse & Analytics](https://github.com/mvsimao/commodities-data-warehouse):** Full-cycle ELT financial market analytics platform featuring automated ingestion, dbt dimensional modeling on PostgreSQL, and Streamlit visualization.
 
 <hr>
 
