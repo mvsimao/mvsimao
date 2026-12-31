@@ -68,7 +68,7 @@ I specialize in bridging **rigorous software engineering practices with data pla
 | **Cloud & Warehouses** | Google Cloud (BigQuery, Cloud Composer, GCS, Pub/Sub), Azure (ADF, Synapse, ADLS Gen2), Snowflake, Databricks |
 | **Data Engineering & Streaming** | PySpark, Delta Lake, Apache Kafka, Redpanda, PostgreSQL, SQL Server |
 | **Orchestration & Modeling** | Apache Airflow (Astronomer Astro CLI), dbt Core, Dataform |
-| **Enterprise & ERP Integration** | SAP HANA, SAP BRIM, SAP CPI |
+| **Enterprise, ERP & CRM Integration** | SAP HANA, SAP BRIM, SAP CPI, HubSpot |
 | **DevOps & Practices** | Terraform (IaC), Docker, CI/CD (GitHub Actions, Azure DevOps), Pytest, FinOps |
 
 <hr>
