@@ -75,6 +75,7 @@ I specialize in bridging **rigorous software engineering practices with data pla
 
 ### :package: Featured Projects
 
+- 🛡️ **[Data PR FinOps Guard](https://github.com/mvsimao/data-pr-finops-guard):** Shift-Left FinOps & data safety guardrail (`sqlglot` + Python AST) for BigQuery, Snowflake, Databricks, dbt, Dataform, and PySpark PRs — usable as CLI, GitHub Action, and Agent Skill.
 - 🤖 **[Autonomous Data Platform Modernization Suite](https://github.com/mvsimao/agent-skills):** Enterprise automation framework for large-scale Databricks (Spark/Delta) to GCP (BigQuery + Dataform + Airflow) migrations via deterministic tooling and surgical LLM code generation.
 - 🌊 **[Real-Time Omnichannel Messaging Lakehouse](https://github.com/mvsimao/realtime-messaging-lakehouse):** End-to-end streaming data platform implementing Medallion architecture using Terraform, Redpanda/Kafka, PySpark, Delta Lake, and BigQuery.
 - 🌪️ **[Modern Data Stack Orchestrator](https://github.com/mvsimao/airflow-data-orchestrator):** Centralized workflow orchestration and data quality validation hub built with Apache Airflow, Astronomer Astro CLI, Docker, and Pytest.
