@@ -73,9 +73,38 @@ I specialize in bridging **rigorous software engineering practices with data pla
 
 <hr>
 
+### :globe_with_meridians: Open-Source Data Platform Ecosystem
+
+All repositories below are designed as a connected **Internal Developer Platform (IDP) for Data** — combining **Infrastructure as Code**, **Shift-Left FinOps Guardrails**, **Deterministic AI Skills**, and **Production Data Workloads**:
+
+```mermaid
+flowchart TB
+    subgraph GOV["Governance & IaC"]
+        IAC["github-iac\n(Terraform + HCP Remote State)"]
+    end
+
+    subgraph GUARD["Shift-Left Guardrails & AI"]
+        FG["data-pr-finops-guard\n(SQL/PySpark PR Gate)"]
+        AS["agent-skills\n(.py-First + Surgical LLM Skills)"]
+    end
+
+    subgraph DATA["Data Platform Workloads"]
+        LH["realtime-messaging-lakehouse\n(GCP Terraform + PySpark + Delta)"]
+        AF["airflow-data-orchestrator\n(Airflow + Astro CLI + Quality Gates)"]
+        DW["commodities-data-warehouse\n(dbt + PostgreSQL + Streamlit)"]
+    end
+
+    IAC -- "manages repos, rulesets & labels" --> FG & AS & LH & AF & DW
+    FG -- "protects PRs via GitHub Actions" --> LH & DW
+    AS -- "standardizes AI-assisted delivery" --> LH & AF & DW
+```
+
+<hr>
+
 ### :package: Featured Projects
 
-- 🛡️ **[Data PR FinOps Guard](https://github.com/mvsimao/data-pr-finops-guard):** Shift-Left FinOps & data safety guardrail (`sqlglot` + Python AST) for BigQuery, Snowflake, Databricks, dbt, Dataform, and PySpark PRs — usable as CLI, GitHub Action, and Agent Skill.
+- 🏗️ **[GitHub-as-Code Platform (`github-iac`)](https://github.com/mvsimao/github-iac):** Self-managed Terraform platform backed by **HCP Terraform** remote state — governs repositories, branch protection rulesets, Dependabot alerts, and standard labels with mocked `terraform test`, `tflint`, and `Trivy` CI.
+- 🛡️ **[Data PR FinOps Guard](https://github.com/mvsimao/data-pr-finops-guard):** Shift-Left FinOps & data safety guardrail (`sqlglot` + Python AST) for BigQuery, Snowflake, Databricks, dbt, Dataform, and PySpark PRs — usable as CLI, GitHub Action, and Agent Skill (actively dogfooded across my data repos).
 - 🤖 **[Autonomous Data Platform Modernization Suite](https://github.com/mvsimao/agent-skills):** Enterprise automation framework for large-scale Databricks (Spark/Delta) to GCP (BigQuery + Dataform + Airflow) migrations via deterministic tooling and surgical LLM code generation.
 - 🌊 **[Real-Time Omnichannel Messaging Lakehouse](https://github.com/mvsimao/realtime-messaging-lakehouse):** End-to-end streaming data platform implementing Medallion architecture using Terraform, Redpanda/Kafka, PySpark, Delta Lake, and BigQuery.
 - 🌪️ **[Modern Data Stack Orchestrator](https://github.com/mvsimao/airflow-data-orchestrator):** Centralized workflow orchestration and data quality validation hub built with Apache Airflow, Astronomer Astro CLI, Docker, and Pytest.
