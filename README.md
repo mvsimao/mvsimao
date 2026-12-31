@@ -86,7 +86,7 @@ I specialize in bridging **rigorous software engineering practices with data pla
 
 <div align="center">
   <a href="https://github.com/mvsimao" id="stats">
-    <img height="150em" src="https://github-stats-extended.vercel.app/api?username=mvsimao&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
-    <img height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mvsimao&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages"/>
+    <img height="150em" src="https://github-stats-extended.vercel.app/api?username=mvsimao&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&include_all_commits=true&hide=contribs,issues" alt="GitHub Stats"/>
+    <img height="150em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mvsimao&layout=compact&theme=github_dark&hide_border=true&exclude_repo=Arduino,SAM,Bomberman_v0.2,Simulador-Sorteio-Copa-2018,Relampago-Marquinhos,Truco,Tetris,Microprocessador,m5stack-spotify-companion&size_weight=0.5&count_weight=0.5&langs_count=6" alt="Top Languages"/>
   </a>
 </div>
