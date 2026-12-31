@@ -2,7 +2,7 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 
   <h1>Hi there, I'm Marcos Vinicius 👋</h1>
-  <p><strong>Senior Data Engineer | Multi-Cloud & AI-Assisted Engineering</strong></p>
+  <p><strong>Senior Data Engineer & Tech Lead | Multi-Cloud Data Architecture & AI-Assisted Engineering</strong></p>
 
   <div id="social-networks">
     <a href="https://www.linkedin.com/in/marcos-v-simao/" target="_blank">
@@ -18,7 +18,7 @@
 
 ### :man_technologist: About Me
 
-Senior Data Engineer with 4+ years of experience designing scalable data architectures, high-performance lakehouse platforms, and leading multi-cloud migrations across **GCP, Azure, Snowflake, and Databricks**.
+Senior Data Engineer & Tech Lead focused on designing scalable data architectures, leading multi-cloud migrations across **GCP, Azure, Snowflake, and Databricks**, and driving technical delivery across engineering teams.
 
 I specialize in bridging **rigorous software engineering practices with data platforms**, with hands-on leadership deploying **deterministic AI-driven engineering (`.py-First + Surgical LLMs`)** to eliminate operational waste (FinOps), ensure automated governance, and accelerate enterprise analytical pipelines.
 
